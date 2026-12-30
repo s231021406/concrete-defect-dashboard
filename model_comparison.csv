@@ -1,0 +1,4 @@
+Model,Test Accuracy,Macro Precision,Macro Recall,Macro F1,Size (MB),Latency (ms/img)
+resnet50,0.7443,0.7672,0.7662,0.7657,201.1,20.55
+efficientnetb0,0.7354,0.7174,0.7244,0.711,16.4,33.43
+mobilenetv2,0.6966,0.7234,0.7037,0.7054,9.3,18.05
